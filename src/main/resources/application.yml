@@ -1,0 +1,13 @@
+spring:
+  datasource:
+    source:
+      url: jdbc:mysql://source-db-endpoint:3306/source_db
+      username: source_user
+      password: source_password
+      driver-class-name: com.mysql.cj.jdbc.Driver
+
+    target:
+      url: jdbc:mysql://target-db-endpoint:3306/target_db
+      username: target_user
+      password: target_password
+      driver-class-name: com.mysql.cj.jdbc.Driver
